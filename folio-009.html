@@ -1,230 +1,215 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FOLIO 009 — SPECULUM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOLIO 009 — REFLEXIO</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
-
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
     min-height: 100vh;
-    padding: 45px 22px;
     background: #000;
     color: #fff;
     font-family: 'IBM Plex Mono', monospace;
-    font-size: 14px;
     font-weight: 300;
-    line-height: 2;
-    text-align: center;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 20px;
 }
 
-main { width: 100%; max-width: 620px; }
-
-.metadata {
-    font-size: 11px;
-    margin-bottom: 65px;
+.container {
+    width: 100%;
+    max-width: 680px;
 }
 
 h1 {
-    font-size: 18px;
-    font-weight: 400;
+    font-size: 15px;
+    font-weight: 300;
     letter-spacing: 5px;
-    margin-bottom: 45px;
+    margin-bottom: 55px;
+}
+
+p {
+    font-size: 13px;
+    line-height: 2.2;
+    margin: 22px 0;
 }
 
 .mirror {
-    width: 180px;
-    max-width: 65%;
+    width: 100%;
+    max-width: 230px;
     margin: 35px auto;
-    display: block;
-    filter: drop-shadow(0 0 12px #555);
+    opacity: 0.8;
 }
 
 .clue {
-    font-size: 12px;
-    letter-spacing: 1px;
-    margin: 35px 0;
-}
-
-.cipher {
-    font-size: 19px;
+    margin-top: 45px;
     letter-spacing: 3px;
-    line-height: 2.5;
-    margin: 55px auto;
-    overflow-wrap: anywhere;
-}
-
-.instruction {
-    margin-top: 40px;
 }
 
 input {
     display: block;
     width: 100%;
-    max-width: 380px;
-    margin: 30px auto 15px;
-    padding: 12px;
+    max-width: 360px;
+    margin: 35px auto 15px;
+    padding: 13px;
     background: transparent;
-    border: 1px solid #555;
-    color: #fff;
+    border: 1px solid #444;
+    color: white;
     font-family: inherit;
     font-size: 13px;
     text-align: center;
     outline: none;
 }
 
-input:focus { border-color: #fff; }
+input:focus {
+    border-color: #aaa;
+}
 
 button {
-    padding: 10px 28px;
     background: transparent;
-    border: 1px solid #fff;
-    color: #fff;
+    color: white;
+    border: 1px solid #555;
+    padding: 12px 30px;
     font-family: inherit;
-    font-size: 13px;
     letter-spacing: 2px;
     cursor: pointer;
 }
 
 button:hover {
-    background: #fff;
-    color: #000;
+    border-color: white;
 }
-
-#result, #error { display: none; }
 
 #result {
-    margin-top: 40px;
-    line-height: 2.5;
+    display: none;
+    margin-top: 45px;
+    line-height: 2.2;
+    font-size: 13px;
 }
 
-#error {
-    margin-top: 25px;
-    font-size: 12px;
+.continue {
+    display: inline-block;
+    margin-top: 35px;
+    color: white;
+    text-decoration: none;
+    border: 1px solid #555;
+    padding: 13px 25px;
+    letter-spacing: 2px;
+}
+
+.continue:hover {
+    border-color: white;
 }
 
 .footer {
-    font-size: 11px;
-    margin-top: 80px;
+    margin-top: 75px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #666;
 }
 
-a { color: #fff; text-decoration: none; }
+a.index {
+    display: block;
+    margin-top: 18px;
+    color: #777;
+    font-size: 10px;
+    text-decoration: none;
+}
 </style>
 </head>
 
 <body>
-<main>
+<div class="container">
 
-<div class="metadata">
-PADRE NUESTRO<br>
-DOCUMENT 009
+    <h1>FOLIO 009</h1>
+
+    <p> A mirror does not create an image.</p>
+    <p>It returns what is already there.</p>
+
+    <div class="mirror">
+        <svg viewBox="0 0 200 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+            <path d="M100 8 C145 8 178 45 178 95 L178 185 C178 225 145 252 100 252 C55 252 22 225 22 185 L22 95 C22 45 55 8 100 8Z"
+                fill="none" stroke="#777" stroke-width="2"/>
+            <path d="M100 18 C140 18 168 52 168 95 L168 185 C168 217 140 242 100 242 C60 242 32 217 32 185 L32 95 C32 52 60 18 100 18Z"
+                fill="#050505" stroke="#444" stroke-width="1"/>
+            <path d="M100 65 C78 65 65 95 65 130 C65 165 80 195 100 195 C120 195 135 165 135 130 C135 95 122 65 100 65Z"
+                fill="#000" opacity="0.9"/>
+        </svg>
+    </div>
+
+    <p class="clue">SPECULUM ORDINEM MUTAT.</p>
+
+    <p>
+        EMARF YTPME NA SI ECAF EHT
+    </p>
+
+    <p>
+        The reflection is not reversed by chance.<br>
+        Read what the mirror returns.
+    </p>
+
+    <input
+        type="text"
+        id="answer"
+        placeholder="ENTER THE ANSWER"
+        autocomplete="off"
+    >
+
+    <button onclick="checkAnswer()">SUBMIT</button>
+
+    <div id="result">
+        <p>The face is an empty frame.</p>
+        <p>
+            A name is not a witness.<br>
+            The one who looks gives the reflection meaning.
+        </p>
+
+        <p>NOVEM VIDENT. UNUS SPECTAT.</p>
+
+        <p>
+            The reflection has returned.<br>
+            The archive has one final page.
+        </p>
+
+        <a class="continue" href="folio-010.html">
+            CONTINUE →
+        </a>
+    </div>
+
+    <div class="footer">
+        RESPICE · 009
+    </div>
+
+    <a class="index" href="index.html">INDEX</a>
+
 </div>
-
-<h1>SPECULUM</h1>
-
-<p>
-A mirror does not create an image.<br>
-It returns what is already there.
-</p>
-
-<svg class="mirror" viewBox="0 0 180 260"
-xmlns="http://www.w3.org/2000/svg">
-
-<defs>
-<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0%" stop-color="#111"/>
-<stop offset="50%" stop-color="#555"/>
-<stop offset="100%" stop-color="#080808"/>
-</linearGradient>
-</defs>
-
-<path d="M90 10
-C35 10 25 65 25 105
-C25 155 45 185 90 205
-C135 185 155 155 155 105
-C155 65 145 10 90 10Z"
-fill="none" stroke="#aaa" stroke-width="2"/>
-
-<path d="M90 20
-C45 20 35 68 35 105
-C35 150 52 175 90 192
-C128 175 145 150 145 105
-C145 68 135 20 90 20Z"
-fill="url(#glass)" stroke="#777" stroke-width="1"/>
-
-<path d="M60 45 Q45 100 65 150"
-fill="none" stroke="#aaa" stroke-width="1" opacity=".35"/>
-
-<path d="M90 205 L90 245"
-stroke="#aaa" stroke-width="2"/>
-
-<path d="M55 245 L125 245"
-stroke="#aaa" stroke-width="2"/>
-
-</svg>
-
-<div class="clue">
-SPECULUM ORDINEM MUTAT.
-</div>
-
-<div class="cipher">
-EMARF YTPME NA SI ECAF EHT
-</div>
-
-<div class="instruction">
-The reflection is not reversed by chance.<br>
-Read what the mirror returns.
-</div>
-
-<input id="answer"
-type="text"
-placeholder="ENTER THE MESSAGE"
-autocomplete="off">
-
-<button onclick="checkAnswer()">SUBMIT</button>
-
-<div id="error">
-THE REFLECTION IS INCOMPLETE.
-</div>
-
-<div id="result">
-The face is an empty frame.
-<br><br>
-A name is not a witness.
-<br><br>
-The one who looks gives the reflection meaning.
-<br><br>
-NOVEM VIDENT. UNUS SPECTAT.
-</div>
-
-<div class="footer">
-RESPICE · 009
-<br><br>
-<a href="index.html">INDEX</a>
-</div>
-
-</main>
 
 <script>
 function checkAnswer() {
-    const input = document.getElementById("answer")
-        .value.trim().toUpperCase().replace(/\s+/g, " ");
+    const answer = document
+        .getElementById("answer")
+        .value
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, " ");
 
-    if (input === "THE FACE IS AN EMPTY FRAME") {
+    if (answer === "THE FACE IS AN EMPTY FRAME") {
         document.getElementById("result").style.display = "block";
-        document.getElementById("error").style.display = "none";
+        document.getElementById("answer").style.display = "none";
+        document.querySelector("button").style.display = "none";
     } else {
-        document.getElementById("error").style.display = "block";
-        document.getElementById("result").style.display = "none";
+        alert("INCORRECT. RESPICE.");
     }
 }
 </script>

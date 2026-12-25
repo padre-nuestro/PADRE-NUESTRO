@@ -1,144 +1,103 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+
 <title>PADRE NUESTRO — INDEX</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
 
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
-    background: #080808;
-    color: #d8cbb0;
-    font-family: 'IBM Plex Mono', monospace;
+    margin: 0;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 28px 20px;
-}
-
-.container {
-    width: 100%;
-    max-width: 680px;
+    padding: 45px 22px;
+    background: #000000;
+    color: #ffffff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 2;
     text-align: center;
-}
 
-.topline {
-    color: #71634c;
-    font-size: 10px;
-    letter-spacing: 4px;
-    margin-bottom: 65px;
-}
-
-.eye {
-    width: 160px;
-    height: 100px;
-    margin: 0 auto 42px;
-    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.eye-shape {
-    width: 125px;
-    height: 65px;
-    border: 1px solid #8c7956;
-    border-radius: 100% 0;
-    transform: rotate(45deg);
-    display: flex;
-    justify-content: center;
-    align-items: center;
+main {
+    width: 100%;
+    max-width: 620px;
 }
 
-.pupil {
-    width: 23px;
-    height: 23px;
-    border: 1px solid #b9a17a;
-    border-radius: 50%;
-    position: relative;
-}
-
-.pupil::after {
-    content: "";
-    position: absolute;
-    width: 5px;
-    height: 5px;
-    background: #b9a17a;
-    border-radius: 50%;
-    top: 8px;
-    left: 8px;
+.metadata {
+    font-size: 11px;
+    margin-bottom: 85px;
 }
 
 h1 {
-    font-family: 'Cinzel', serif;
-    font-weight: 400;
-    font-size: clamp(27px, 7vw, 46px);
-    letter-spacing: 5px;
-    margin-bottom: 13px;
+    font-size: clamp(22px, 6vw, 32px);
+    font-weight: 300;
+    letter-spacing: 4px;
+    margin: 0 0 15px;
 }
 
 .subtitle {
-    color: #8c7956;
     font-size: 11px;
-    letter-spacing: 5px;
-    margin-bottom: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 75px;
 }
 
 .motto {
-    font-family: 'Cinzel', serif;
     font-size: 15px;
-    line-height: 2;
-    color: #b9b3a7;
-    margin-bottom: 13px;
-}
-
-.translation {
-    font-size: 10px;
-    color: #716b60;
+    line-height: 2.5;
     margin-bottom: 65px;
 }
 
-.divider {
-    width: 65px;
-    height: 1px;
-    background: #594b36;
-    margin: 0 auto 35px;
-}
-
 .archive {
-    font-size: 10px;
-    letter-spacing: 3px;
-    color: #8c7956;
-    margin-bottom: 20px;
+    font-size: 11px;
+    margin-bottom: 25px;
 }
 
 .status {
-    font-size: 10px;
-    color: #716b60;
-    line-height: 2.2;
+    font-size: 11px;
+    line-height: 2.5;
+}
+
+.documents {
+    margin-top: 65px;
+}
+
+.documents a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 12px 0;
+}
+
+.documents a:hover {
+    opacity: 0.6;
 }
 
 .footer {
     margin-top: 85px;
-    font-size: 9px;
-    color: #49443a;
-    letter-spacing: 2px;
+    font-size: 10px;
 }
 
-@media (max-width: 400px) {
-    .topline {
-        margin-bottom: 45px;
+@media (max-width: 480px) {
+    .metadata {
+        margin-bottom: 65px;
+    }
+
+    .subtitle {
+        margin-bottom: 60px;
     }
 
     .footer {
@@ -149,50 +108,40 @@ h1 {
 </head>
 
 <body>
-<main class="container">
+<main>
 
-    <div class="topline">
-        ARCHIVUM · DOCUMENTUM 000
-    </div>
+<div class="metadata">
+ARCHIVUM · DOCUMENTUM 000
+</div>
 
-    <div class="eye">
-        <div class="eye-shape">
-            <div class="pupil"></div>
-        </div>
-    </div>
+<h1>PADRE NUESTRO</h1>
 
-    <h1>PADRE NUESTRO</h1>
+<div class="subtitle">
+ARCHIVUM TENEBRARUM
+</div>
 
-    <div class="subtitle">
-        ARCHIVUM TENEBRARUM
-    </div>
+<div class="motto">
+NOVEM VIDENT.<br>
+UNUS SPECTAT.
+</div>
 
-    <div class="divider"></div>
+<div class="archive">
+INDEX
+</div>
 
-    <div class="motto">
-        NOVEM VIDENT.<br>
-        UNUS SPECTAT.
-    </div>
+<div class="status">
+ARCHIVE STATUS: INCOMPLETE<br>
+DOCUMENTS: 001<br>
+CLASSIFICATION: UNKNOWN
+</div>
 
-    <div class="translation">
-        NINE SEE. ONE OBSERVES.
-    </div>
+<div class="documents">
+<a href="folio-001.html">FOLIO 001 — PRIMA LECTIO</a>
+</div>
 
-    <div class="divider"></div>
-
-    <div class="archive">
-        INDEX
-    </div>
-
-    <div class="status">
-        ARCHIVE STATUS: INCOMPLETE<br>
-        DOCUMENTS: 000<br>
-        CLASSIFICATION: UNKNOWN
-    </div>
-
-    <div class="footer">
-        NON OMNIA VIDERE DEBES
-    </div>
+<div class="footer">
+NON OMNIA VIDERE DEBES
+</div>
 
 </main>
 </body>

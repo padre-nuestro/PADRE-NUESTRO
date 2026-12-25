@@ -1,13 +1,13 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FOLIO 001 — PADRE NUESTRO</title>
+
+<title>FOLIO 001</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=IBM+Plex+Mono&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
 
 * {
     box-sizing: border-box;
@@ -15,96 +15,86 @@
 
 body {
     margin: 0;
-    padding: 35px 20px;
+    padding: 55px 25px;
     background: #080808;
-    color: #d8cbb0;
+    color: #b9b3a7;
     font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2;
 }
 
-.page {
-    max-width: 650px;
+main {
+    max-width: 620px;
     margin: 0 auto;
-    border: 1px solid #594b36;
-    padding: 35px 25px;
-    min-height: 85vh;
 }
 
-.number {
-    color: #8c7956;
+.metadata {
+    color: #625e55;
     font-size: 11px;
-    letter-spacing: 3px;
-    text-align: center;
+    margin-bottom: 65px;
 }
 
 h1 {
-    font-family: 'Cinzel', serif;
-    font-size: 25px;
-    font-weight: normal;
-    text-align: center;
-    margin: 55px 0 15px;
-}
-
-.subtitle {
-    text-align: center;
-    font-size: 10px;
-    color: #8c7956;
-    letter-spacing: 3px;
-}
-
-hr {
-    border: 0;
-    border-top: 1px solid #594b36;
-    margin: 35px 0;
+    font-size: 15px;
+    font-weight: 400;
+    color: #d8cbb0;
+    margin-bottom: 35px;
 }
 
 p {
-    font-size: 13px;
-    line-height: 2.1;
-    color: #b9b3a7;
+    margin: 0 0 25px;
 }
 
-.latin {
-    font-family: 'Cinzel', serif;
-    text-align: center;
-    font-size: 17px;
-    line-height: 2.2;
-    color: #d8cbb0;
-    margin: 40px 0;
+.text {
+    margin-top: 45px;
 }
 
 .code {
-    text-align: center;
-    font-size: 17px;
-    letter-spacing: 7px;
-    color: #8c7956;
     margin: 45px 0;
+    color: #d8cbb0;
+    letter-spacing: 3px;
 }
 
 .footer {
-    text-align: center;
-    color: #71634c;
-    font-size: 10px;
-    margin-top: 65px;
-    letter-spacing: 2px;
+    margin-top: 90px;
+    color: #625e55;
+    font-size: 11px;
 }
 
 a {
     color: #8c7956;
     text-decoration: none;
 }
+
+a:hover {
+    color: #d8cbb0;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 35px 22px;
+        font-size: 13px;
+    }
+
+    .metadata {
+        margin-bottom: 50px;
+    }
+}
 </style>
 </head>
 
 <body>
-<main class="page">
+<main>
 
-<div class="number">PADRE NUESTRO · FOLIO 001</div>
+<div class="metadata">
+PADRE NUESTRO<br>
+DOCUMENT 001
+</div>
 
 <h1>PRIMA LECTIO</h1>
 
-<div class="subtitle">THE FIRST READING</div>
-
-<hr>
+<div class="text">
 
 <p>
 The archive does not begin with a name.
@@ -118,12 +108,10 @@ Before the witness, there was that which
 could not be witnessed.
 </p>
 
-<div class="latin">
+<p>
 NOVEM VIDENT.<br>
 UNUS SPECTAT.
-</div>
-
-<hr>
+</p>
 
 <p>
 Nine signs remain.
@@ -136,26 +124,26 @@ The first key was never hidden.
 It was merely read incorrectly.
 </p>
 
+</div>
+
 <div class="code">
 15 · 3 · 21 · 12 · 9 · 19
 </div>
 
-<p style="text-align:center">
+<p>
 A = 1<br>
 B = 2<br>
 C = 3
 </p>
 
-<hr>
-
-<p style="text-align:center">
+<p>
 Do not seek the answer in the numbers alone.
 </p>
 
 <div class="footer">
 RESPICE · 001
 <br><br>
-<a href="index.html">RETURN TO INDEX</a>
+<a href="index.html">INDEX</a>
 </div>
 
 </main>

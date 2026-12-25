@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>PADRE NUESTRO — INDEX</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: #d8cbb0;
+    font-family: 'IBM Plex Mono', monospace;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 680px;
+    text-align: center;
+}
+
+.topline {
+    color: #71634c;
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-bottom: 65px;
+}
+
+.eye {
+    width: 160px;
+    height: 100px;
+    margin: 0 auto 42px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eye-shape {
+    width: 125px;
+    height: 65px;
+    border: 1px solid #8c7956;
+    border-radius: 100% 0;
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pupil {
+    width: 23px;
+    height: 23px;
+    border: 1px solid #b9a17a;
+    border-radius: 50%;
+    position: relative;
+}
+
+.pupil::after {
+    content: "";
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: #b9a17a;
+    border-radius: 50%;
+    top: 8px;
+    left: 8px;
+}
+
+h1 {
+    font-family: 'Cinzel', serif;
+    font-weight: 400;
+    font-size: clamp(27px, 7vw, 46px);
+    letter-spacing: 5px;
+    margin-bottom: 13px;
+}
+
+.subtitle {
+    color: #8c7956;
+    font-size: 11px;
+    letter-spacing: 5px;
+    margin-bottom: 48px;
+}
+
+.motto {
+    font-family: 'Cinzel', serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #b9b3a7;
+    margin-bottom: 13px;
+}
+
+.translation {
+    font-size: 10px;
+    color: #716b60;
+    margin-bottom: 65px;
+}
+
+.divider {
+    width: 65px;
+    height: 1px;
+    background: #594b36;
+    margin: 0 auto 35px;
+}
+
+.archive {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #8c7956;
+    margin-bottom: 20px;
+}
+
+.status {
+    font-size: 10px;
+    color: #716b60;
+    line-height: 2.2;
+}
+
+.footer {
+    margin-top: 85px;
+    font-size: 9px;
+    color: #49443a;
+    letter-spacing: 2px;
+}
+
+@media (max-width: 400px) {
+    .topline {
+        margin-bottom: 45px;
+    }
+
+    .footer {
+        margin-top: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+    <div class="topline">
+        ARCHIVUM · DOCUMENTUM 000
+    </div>
+
+    <div class="eye">
+        <div class="eye-shape">
+            <div class="pupil"></div>
+        </div>
+    </div>
+
+    <h1>PADRE NUESTRO</h1>
+
+    <div class="subtitle">
+        ARCHIVUM TENEBRARUM
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="motto">
+        NOVEM VIDENT.<br>
+        UNUS SPECTAT.
+    </div>
+
+    <div class="translation">
+        NINE SEE. ONE OBSERVES.
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="archive">
+        INDEX
+    </div>
+
+    <div class="status">
+        ARCHIVE STATUS: INCOMPLETE<br>
+        DOCUMENTS: 000<br>
+        CLASSIFICATION: UNKNOWN
+    </div>
+
+    <div class="footer">
+        NON OMNIA VIDERE DEBES
+    </div>
+
+</main>
+</body>
+</html>

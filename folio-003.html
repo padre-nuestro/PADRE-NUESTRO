@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>FOLIO 003 — PADRE NUESTRO</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 45px 22px;
+    background: #000;
+    color: #fff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    width: 100%;
+    max-width: 620px;
+}
+
+.metadata {
+    font-size: 11px;
+    margin-bottom: 75px;
+}
+
+h1 {
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 55px;
+}
+
+.message {
+    font-size: 17px;
+    letter-spacing: 3px;
+    line-height: 2.5;
+    margin: 60px 0;
+    overflow-wrap: anywhere;
+}
+
+.clue {
+    font-size: 12px;
+    margin-top: 55px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 35px auto 15px;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#result, #error {
+    display: none;
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+.footer {
+    font-size: 11px;
+    margin-top: 90px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<div class="metadata">
+PADRE NUESTRO<br>
+DOCUMENT 003
+</div>
+
+<h1>HIERARCHIA</h1>
+
+<p>
+Nine names were preserved.
+</p>
+
+<p>
+Three orders were remembered.
+</p>
+
+<p>
+The last was never the least.
+</p>
+
+<div class="message">
+RRGH PICU<br>
+XSH IS<br>
+BTI ZZDRX
+</div>
+
+<div class="clue">
+NON NOMEN, SED CLAVIS.
+</div>
+
+<p>
+The ninth name is not the answer.<br>
+It is the instrument.
+</p>
+
+<p>
+What does the message reveal?
+</p>
+
+<input
+    type="text"
+    id="answer"
+    placeholder="ENTER THE MESSAGE"
+    autocomplete="off"
+>
+
+<button onclick="checkAnswer()">SUBMIT</button>
+
+<div id="error">
+THE MESSAGE REMAINS UNREAD.
+</div>
+
+<div id="result">
+Three rows.<br>
+Three triads.<br>
+One hierarchy.
+<br><br>
+The archive remembers.
+</div>
+
+<div class="footer">
+RESPICE · 003
+<br><br>
+<a href="index.html">INDEX</a>
+</div>
+
+</main>
+
+<script>
+function checkAnswer() {
+    const input = document.getElementById("answer")
+        .value
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, " ");
+
+    const correct = "READ EACH ROW AS ONE ORDER";
+
+    if (input === correct) {
+        document.getElementById("result").style.display = "block";
+        document.getElementById("error").style.display = "none";
+    } else {
+        document.getElementById("error").style.display = "block";
+        document.getElementById("result").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

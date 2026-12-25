@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>FOLIO 007 — PADRE NUESTRO</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 45px 22px;
+    background: #000;
+    color: #fff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    width: 100%;
+    max-width: 620px;
+}
+
+.metadata {
+    font-size: 11px;
+    margin-bottom: 65px;
+}
+
+h1 {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin-bottom: 45px;
+}
+
+.message {
+    font-size: 16px;
+    letter-spacing: 3px;
+    line-height: 2.5;
+    margin: 45px 0;
+    overflow-wrap: anywhere;
+}
+
+.eye {
+    width: 210px;
+    max-width: 70%;
+    margin: 35px auto 15px;
+    display: block;
+    filter: drop-shadow(0 0 12px #555);
+}
+
+.clue {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+.instruction {
+    margin-top: 45px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 30px auto 15px;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#result, #error {
+    display: none;
+    margin-top: 35px;
+    font-size: 13px;
+}
+
+.footer {
+    font-size: 11px;
+    margin-top: 80px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<div class="metadata">
+PADRE NUESTRO<br>
+DOCUMENT 007
+</div>
+
+<h1>RESURRECTIO</h1>
+
+<p>
+What is written may not be seen.
+<br>
+What is seen may not be read.
+<br>
+Look closer.
+</p>
+
+<div class="message">
+QZK WZKQ ZWQK WZKQ<br>
+VQK ZWQK QZK WQKQ<br>
+ZQK WZKQ QWZK VQK<br>
+WZKQ ZQK WQKQ ZWQK
+</div>
+
+<svg class="eye" viewBox="0 0 300 180"
+     xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+    <radialGradient id="iris">
+        <stop offset="0%" stop-color="#111"/>
+        <stop offset="35%" stop-color="#777"/>
+        <stop offset="65%" stop-color="#222"/>
+        <stop offset="100%" stop-color="#aaa"/>
+    </radialGradient>
+
+    <radialGradient id="pupil">
+        <stop offset="0%" stop-color="#000"/>
+        <stop offset="80%" stop-color="#050505"/>
+        <stop offset="100%" stop-color="#222"/>
+    </radialGradient>
+
+    <clipPath id="eyeShape">
+        <path d="M20 90 Q150 -10 280 90 Q150 190 20 90Z"/>
+    </clipPath>
+</defs>
+
+<!-- Outer eyelid -->
+<path d="M12 90 Q150 -20 288 90"
+      fill="none" stroke="#aaa" stroke-width="2"/>
+
+<path d="M12 90 Q150 200 288 90"
+      fill="none" stroke="#888" stroke-width="2"/>
+
+<!-- Eye surface -->
+<g clip-path="url(#eyeShape)">
+
+    <rect width="300" height="180" fill="#080808"/>
+
+    <!-- Iris -->
+    <circle cx="150" cy="90" r="52"
+            fill="url(#iris)" stroke="#aaa" stroke-width="1"/>
+
+    <!-- Iris details -->
+    <circle cx="150" cy="90" r="43"
+            fill="none" stroke="#555" stroke-width="2"/>
+
+    <g stroke="#aaa" stroke-width="1" opacity=".65">
+        <path d="M150 40 L150 48"/>
+        <path d="M150 132 L150 140"/>
+        <path d="M100 90 L108 90"/>
+        <path d="M192 90 L200 90"/>
+        <path d="M115 55 L121 62"/>
+        <path d="M179 118 L185 125"/>
+        <path d="M185 55 L179 62"/>
+        <path d="M121 118 L115 125"/>
+        <path d="M130 45 L134 56"/>
+        <path d="M166 124 L170 135"/>
+        <path d="M95 75 L107 79"/>
+        <path d="M193 101 L205 105"/>
+    </g>
+
+    <!-- Pupil -->
+    <circle cx="150" cy="90" r="24"
+            fill="url(#pupil)"/>
+
+    <circle cx="142" cy="80" r="5"
+            fill="#fff" opacity=".8"/>
+
+</g>
+
+<!-- Eyelid contours -->
+<path d="M20 90 Q150 -10 280 90"
+      fill="none" stroke="#ddd" stroke-width="1"/>
+
+<path d="M20 90 Q150 190 280 90"
+      fill="none" stroke="#bbb" stroke-width="1"/>
+
+<!-- Fine engraving lines -->
+<g stroke="#777" stroke-width="1" opacity=".6">
+    <path d="M35 74 L22 60"/>
+    <path d="M55 58 L44 42"/>
+    <path d="M78 43 L70 27"/>
+    <path d="M265 74 L278 60"/>
+    <path d="M245 58 L256 42"/>
+    <path d="M222 43 L230 27"/>
+</g>
+
+</svg>
+
+<div class="clue">
+NON OMNIA QUAE LEGUNTUR, VIDENTUR.
+</div>
+
+<div class="instruction">
+Observe the form.<br>
+Find the pattern.
+</div>
+
+<input
+    type="text"
+    id="answer"
+    placeholder="ENTER THE MESSAGE"
+    autocomplete="off"
+>
+
+<button onclick="checkAnswer()">SUBMIT</button>
+
+<div id="error">
+THE MESSAGE REMAINS HIDDEN.
+</div>
+
+<div id="result">
+The observer has been revealed.
+<br><br>
+But the archive is not complete.
+<br><br>
+RESPICE.
+</div>
+
+<div class="footer">
+RESPICE · 007
+<br><br>
+<a href="index.html">INDEX</a>
+</div>
+
+</main>
+
+<script>
+function checkAnswer() {
+    const input = document.getElementById("answer")
+        .value
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, " ");
+
+    const correct = "OBSERVATOR";
+
+    if (input === correct) {
+        document.getElementById("result").style.display = "block";
+        document.getElementById("error").style.display = "none";
+    } else {
+        document.getElementById("error").style.display = "block";
+        document.getElementById("result").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

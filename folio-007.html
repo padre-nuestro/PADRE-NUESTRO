@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>FOLIO 007 — PADRE NUESTRO</title>
+<title>FOLIO 007 — RESURRECTIO</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
@@ -47,17 +47,14 @@ h1 {
 }
 
 .message {
-    font-size: 16px;
-    letter-spacing: 3px;
+    margin: 35px 0;
     line-height: 2.5;
-    margin: 45px 0;
-    overflow-wrap: anywhere;
 }
 
 .eye {
     width: 210px;
-    max-width: 70%;
-    margin: 35px auto 15px;
+    max-width: 75%;
+    margin: 35px auto 25px;
     display: block;
     filter: drop-shadow(0 0 12px #555);
 }
@@ -84,6 +81,11 @@ input {
     font-family: inherit;
     font-size: 13px;
     text-align: center;
+    outline: none;
+}
+
+input:focus {
+    border-color: #fff;
 }
 
 button {
@@ -92,13 +94,37 @@ button {
     border: 1px solid #fff;
     color: #fff;
     font-family: inherit;
+    font-size: 14px;
     cursor: pointer;
 }
 
-#result, #error {
+#result {
     display: none;
-    margin-top: 35px;
+    margin-top: 40px;
+    line-height: 2.5;
+}
+
+.continue {
+    display: none;
+    width: fit-content;
+    margin: 35px auto 0;
+    padding: 10px 30px;
+    border: 1px solid #fff;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 3px;
     font-size: 13px;
+}
+
+.continue:hover {
+    background: #fff;
+    color: #000;
+}
+
+#error {
+    display: none;
+    margin-top: 30px;
+    font-size: 12px;
 }
 
 .footer {
@@ -123,23 +149,14 @@ DOCUMENT 007
 
 <h1>RESURRECTIO</h1>
 
-<p>
-What is written may not be seen.
-<br>
-What is seen may not be read.
-<br>
-Look closer.
-</p>
-
 <div class="message">
-QZK WZKQ ZWQK WZKQ<br>
-VQK ZWQK QZK WQKQ<br>
-ZQK WZKQ QWZK VQK<br>
-WZKQ ZQK WQKQ ZWQK
+What is written may not be seen.<br>
+What is seen may not be read.<br>
+Look closer.
 </div>
 
 <svg class="eye" viewBox="0 0 300 180"
-     xmlns="http://www.w3.org/2000/svg">
+xmlns="http://www.w3.org/2000/svg">
 
 <defs>
     <radialGradient id="iris">
@@ -160,25 +177,21 @@ WZKQ ZQK WQKQ ZWQK
     </clipPath>
 </defs>
 
-<!-- Outer eyelid -->
 <path d="M12 90 Q150 -20 288 90"
-      fill="none" stroke="#aaa" stroke-width="2"/>
+fill="none" stroke="#aaa" stroke-width="2"/>
 
 <path d="M12 90 Q150 200 288 90"
-      fill="none" stroke="#888" stroke-width="2"/>
+fill="none" stroke="#888" stroke-width="2"/>
 
-<!-- Eye surface -->
 <g clip-path="url(#eyeShape)">
 
     <rect width="300" height="180" fill="#080808"/>
 
-    <!-- Iris -->
     <circle cx="150" cy="90" r="52"
-            fill="url(#iris)" stroke="#aaa" stroke-width="1"/>
+    fill="url(#iris)" stroke="#aaa" stroke-width="1"/>
 
-    <!-- Iris details -->
     <circle cx="150" cy="90" r="43"
-            fill="none" stroke="#555" stroke-width="2"/>
+    fill="none" stroke="#555" stroke-width="2"/>
 
     <g stroke="#aaa" stroke-width="1" opacity=".65">
         <path d="M150 40 L150 48"/>
@@ -191,27 +204,22 @@ WZKQ ZQK WQKQ ZWQK
         <path d="M121 118 L115 125"/>
         <path d="M130 45 L134 56"/>
         <path d="M166 124 L170 135"/>
-        <path d="M95 75 L107 79"/>
-        <path d="M193 101 L205 105"/>
     </g>
 
-    <!-- Pupil -->
     <circle cx="150" cy="90" r="24"
-            fill="url(#pupil)"/>
+    fill="url(#pupil)"/>
 
     <circle cx="142" cy="80" r="5"
-            fill="#fff" opacity=".8"/>
+    fill="#fff" opacity=".8"/>
 
 </g>
 
-<!-- Eyelid contours -->
 <path d="M20 90 Q150 -10 280 90"
-      fill="none" stroke="#ddd" stroke-width="1"/>
+fill="none" stroke="#ddd" stroke-width="1"/>
 
 <path d="M20 90 Q150 190 280 90"
-      fill="none" stroke="#bbb" stroke-width="1"/>
+fill="none" stroke="#bbb" stroke-width="1"/>
 
-<!-- Fine engraving lines -->
 <g stroke="#777" stroke-width="1" opacity=".6">
     <path d="M35 74 L22 60"/>
     <path d="M55 58 L44 42"/>
@@ -253,6 +261,16 @@ But the archive is not complete.
 RESPICE.
 </div>
 
+<a
+    class="continue"
+    id="continueLink"
+    href="https://imgur.com/a/I6C6sHq"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+CONTINUE →
+</a>
+
 <div class="footer">
 RESPICE · 007
 <br><br>
@@ -263,6 +281,7 @@ RESPICE · 007
 
 <script>
 function checkAnswer() {
+
     const input = document.getElementById("answer")
         .value
         .trim()
@@ -271,12 +290,22 @@ function checkAnswer() {
 
     const correct = "OBSERVATOR";
 
+    const result = document.getElementById("result");
+    const error = document.getElementById("error");
+    const continueLink = document.getElementById("continueLink");
+
     if (input === correct) {
-        document.getElementById("result").style.display = "block";
-        document.getElementById("error").style.display = "none";
+
+        result.style.display = "block";
+        continueLink.style.display = "inline-block";
+        error.style.display = "none";
+
     } else {
-        document.getElementById("error").style.display = "block";
-        document.getElementById("result").style.display = "none";
+
+        error.style.display = "block";
+        result.style.display = "none";
+        continueLink.style.display = "none";
+
     }
 }
 </script>

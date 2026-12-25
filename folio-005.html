@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>FOLIO 005 — PADRE NUESTRO</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 45px 22px;
+    background: #000;
+    color: #fff;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 2;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main {
+    width: 100%;
+    max-width: 620px;
+}
+
+.metadata {
+    font-size: 11px;
+    margin-bottom: 75px;
+}
+
+h1 {
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 55px;
+}
+
+.message {
+    font-size: 17px;
+    letter-spacing: 3px;
+    line-height: 2.5;
+    margin: 65px 0;
+    overflow-wrap: anywhere;
+}
+
+.clue {
+    font-size: 12px;
+    margin-top: 60px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    margin: 35px auto 15px;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid #555;
+    color: #fff;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    background: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#result, #error {
+    display: none;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+.footer {
+    font-size: 11px;
+    margin-top: 90px;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<div class="metadata">
+PADRE NUESTRO<br>
+DOCUMENT 005
+</div>
+
+<h1>SPECULUM</h1>
+
+<p>
+A mirror does not create an image.
+</p>
+
+<p>
+It returns what is already there.
+</p>
+
+<div class="message">
+GSV<br>
+DRGMVHH<br>
+RH<br>
+GSV<br>
+IVZWVI
+</div>
+
+<div class="clue">
+SPECULUM LITTERAS INVERSAS REFERT.
+</div>
+
+<p>
+Nothing was added.<br>
+Nothing was removed.<br>
+Only the order was reversed.
+</p>
+
+<p>
+What does the mirror reveal?
+</p>
+
+<input
+    type="text"
+    id="answer"
+    placeholder="ENTER THE MESSAGE"
+    autocomplete="off"
+>
+
+<button onclick="checkAnswer()">SUBMIT</button>
+
+<div id="error">
+THE REFLECTION IS INCOMPLETE.
+</div>
+
+<div id="result">
+The mirror has no face.<br>
+It returns the one who looks.
+<br><br>
+NOVEM VIDENT.<br>
+UNUS SPECTAT.
+</div>
+
+<div class="footer">
+RESPICE · 005
+<br><br>
+<a href="index.html">INDEX</a>
+</div>
+
+</main>
+
+<script>
+function checkAnswer() {
+    const input = document.getElementById("answer")
+        .value
+        .trim()
+        .toUpperCase()
+        .replace(/\s+/g, " ");
+
+    const correct = "THE WITNESS IS THE READER";
+
+    if (input === correct) {
+        document.getElementById("result").style.display = "block";
+        document.getElementById("error").style.display = "none";
+    } else {
+        document.getElementById("error").style.display = "block";
+        document.getElementById("result").style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
